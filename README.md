@@ -1,8 +1,7 @@
 # ✈️ Airline Data Analysis Project
 
 ## 📌 Project Overview
-This project focuses on analyzing airline flight operations to identify trends, understand flight delays, and evaluate overall airline performance.
-
+This project analyzes 55,000 airline flight records from January 2025 to December 2025. The analysis focuses on flight operations, departure and arrival delays, airline performance, route performance, cancellations, and passenger impact.
 The objective is to transform raw airline data into meaningful insights using Python, SQL, Excel, and Power BI.
 
 ## 🎯 Project Objectives
@@ -20,6 +19,16 @@ The objective is to transform raw airline data into meaningful insights using Py
 - **SQL:** Data Analysis and Querying
 - **Power BI:** Interactive Dashboard Development
 - **Excel:** Data Exploration
+  
+ ## 📊 Key Findings
+
+- Total flights analyzed: 55,000.
+- Completed flights: 53,364 (97.03%).
+- Cancelled flights: 1,300 (2.36%).
+- Diverted flights: 336 (0.61%).
+- Average departure delay: 9.70 minutes.
+- Average arrival delay: 10.63 minutes.
+- Total recorded passenger-impact values: 7,576,561.
 
 ## 📊 Key Analysis
 - Total Flights
@@ -35,8 +44,18 @@ The objective is to transform raw airline data into meaningful insights using Py
 ## 📈 Dashboard
 An interactive Power BI dashboard is developed to visualize airline operations, flight status, monthly trends, and delay analysis.
 
-## 🔍 Key Insights
-Insights will be added after completing the analysis and dashboard.
+## 🔍 Conclusion
+
+The analysis provides a structured view of airline operations during 2025. It identifies differences in airline performance, route-level delay patterns, cancellation activity, and passenger impact.
+
+These findings can help airline operations teams identify areas requiring further investigation and prioritize operational improvement efforts.
+
+## 🔍 Data Interpretation Notes
+
+- Average delay calculations use available non-missing delay values.
+- Negative delay values were retained in the calculations and require careful interpretation.
+- Passenger-impact totals represent the sum of the dataset's passengers_affected column and should not be interpreted as unique individual passengers.
+- Observed patterns identify areas for investigation; they do not establish the causes of delays or cancellations.
 
 ## 👩‍💻 Author
 Created as a Data Analytics Portfolio Project.
